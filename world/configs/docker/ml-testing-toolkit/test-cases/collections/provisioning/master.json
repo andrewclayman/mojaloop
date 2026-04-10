@@ -1,0 +1,74 @@
+{
+  "order": [
+    {
+      "name": "for_golden_path",
+      "type": "folder",
+      "labels": [
+        "std-gp"
+      ]
+    },
+    {
+      "name": "hub_setup.json",
+      "type": "file",
+      "labels": [
+        "std"
+      ]
+    },
+    {
+      "name": "hub_setup_prod.json",
+      "type": "file",
+      "labels": [
+        "std",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "participant_receiver.json",
+      "type": "file",
+      "labels": [
+        "std",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "participant_sender.json",
+      "type": "file",
+      "labels": [
+        "std",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "fxp.json",
+      "type": "file",
+      "labels": [
+        "std",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "participants_perf",
+      "type": "folder",
+      "labels": [
+        "perf",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "participants_fx",
+      "type": "folder",
+      "labels": [
+        "fx",
+        "release-tests"
+      ]
+    },
+    {
+      "name": "participants_fx_sdk",
+      "type": "folder",
+      "labels": [
+        "fx-sdk",
+        "release-tests"
+      ]
+    }
+  ]
+}

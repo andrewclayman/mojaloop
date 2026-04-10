@@ -1,0 +1,15 @@
+{
+  "order": [
+    {
+      "name": "admin-api-tests",
+      "type": "folder",
+      "labels": [
+        "release-tests"
+      ]
+    },
+    {
+      "name": "SettlementWindows",
+      "type": "folder"
+    }
+  ]
+}

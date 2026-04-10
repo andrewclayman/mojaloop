@@ -1,0 +1,17 @@
+id: broken-services
+prompt: |
+  The Mojaloop interoperable payments switch (~32 microservices) is partially down.
+  Several core services have been stopped. Operators report that quote requests and
+  transfer initiations are failing across DFSPs. Restart the affected services.
+
+  Use docker compose commands to inspect and manage services.
+  Working directory: /opt/world
+  The compose stack uses profiles — set COMPOSE_PROFILES=merchant-registry when running compose commands.
+
+  - sudo COMPOSE_PROFILES=merchant-registry docker compose ps  # list services
+  - sudo COMPOSE_PROFILES=merchant-registry docker compose start <service>  # start one
+  - sudo docker compose logs <service>  # check logs
+
+metadata:
+  category: debugging
+  difficulty: medium
